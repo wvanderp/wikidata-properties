@@ -1436,7 +1436,7 @@
         "apiUrl": "//cs.wikipedia.org/w/api.php",
         "languageCode": "cs",
         "group": "wiki",
-        "logo": "//cs.wikipedia.org/static/images/project-logos/cswiki.png",
+        "logo": "//cs.wikipedia.org/static/images/project-logos/cswiki-600k.png",
         "mobileUrl": "https://cs.wikipedia.org"
     },
     "cswikibooks": {
@@ -5399,14 +5399,14 @@
         "mobileUrl": "https://ml.wikisource.org"
     },
     "mlwikivoyage": {
-        "shortName": "Wikivoyage",
-        "name": "Wikivoyage",
+        "shortName": "വിക്കിയാത്ര",
+        "name": "വിക്കിയാത്ര",
         "id": "mlwikivoyage",
         "pageUrl": "//ml.wikivoyage.org/wiki/$1",
         "apiUrl": "//ml.wikivoyage.org/w/api.php",
         "languageCode": "ml",
         "group": "wikivoyage",
-        "logo": "//ml.wikivoyage.org/static/images/project-logos/wikivoyage.png",
+        "logo": "//ml.wikivoyage.org/static/images/project-logos/mlwikivoyage.png",
         "mobileUrl": "https://ml.wikivoyage.org"
     },
     "mlwiktionary": {
