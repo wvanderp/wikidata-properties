@@ -1436,7 +1436,7 @@
         "apiUrl": "//cs.wikipedia.org/w/api.php",
         "languageCode": "cs",
         "group": "wiki",
-        "logo": "//cs.wikipedia.org/static/images/project-logos/cswiki-600k.png",
+        "logo": "//cs.wikipedia.org/static/images/project-logos/cswiki.png",
         "mobileUrl": "https://cs.wikipedia.org"
     },
     "cswikibooks": {
@@ -5091,8 +5091,8 @@
         "mobileUrl": "https://mad.wikisource.org"
     },
     "madwiktionary": {
-        "shortName": "Wikikamus",
-        "name": "Wikikamus",
+        "shortName": "Wikioca'",
+        "name": "Wikioca'",
         "id": "madwiktionary",
         "pageUrl": "//mad.wiktionary.org/wiki/$1",
         "apiUrl": "//mad.wiktionary.org/w/api.php",
@@ -8045,7 +8045,7 @@
         "apiUrl": "//tcy.wikipedia.org/w/api.php",
         "languageCode": "tcy",
         "group": "wiki",
-        "logo": "//tcy.wikipedia.org/static/images/project-logos/tcywiki-10-alt.png",
+        "logo": "//tcy.wikipedia.org/static/images/project-logos/tcywiki.png",
         "mobileUrl": "https://tcy.wikipedia.org"
     },
     "tcywikisource": {
