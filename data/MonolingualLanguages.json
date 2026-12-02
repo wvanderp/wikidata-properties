@@ -4350,6 +4350,26 @@
         "name": "Etruscan"
     },
     {
+        "code": "evn",
+        "autonym": "evn",
+        "name": "Evenki"
+    },
+    {
+        "code": "evn-cyrl",
+        "autonym": "evn-cyrl",
+        "name": "Evenki (Cyrillic script)"
+    },
+    {
+        "code": "evn-latn",
+        "autonym": "evn-latn",
+        "name": "Evenki (Latin script)"
+    },
+    {
+        "code": "evn-mong",
+        "autonym": "evn-mong",
+        "name": "Evenki (Mongolian script)"
+    },
+    {
         "code": "eya",
         "autonym": "eya",
         "name": "Eyak"
@@ -4900,6 +4920,11 @@
         "name": "Kanembu"
     },
     {
+        "code": "kbo",
+        "autonym": "kbo",
+        "name": "Keliko"
+    },
+    {
         "code": "kck",
         "autonym": "kck",
         "name": "Kalanga"
@@ -4928,6 +4953,21 @@
         "code": "kfr",
         "autonym": "kfr",
         "name": "Kutchi"
+    },
+    {
+        "code": "kfx",
+        "autonym": "kfx",
+        "name": "Kullui"
+    },
+    {
+        "code": "kfx-deva",
+        "autonym": "kfx-deva",
+        "name": "Kullui (Devanagari script)"
+    },
+    {
+        "code": "kfx-takr",
+        "autonym": "kfx-takr",
+        "name": "Kullui (Takri script)"
     },
     {
         "code": "kge-arab",
@@ -5480,6 +5520,11 @@
         "name": "Mohawk"
     },
     {
+        "code": "mr-knda",
+        "autonym": "mr-knda",
+        "name": "Marathi (Kannada script)"
+    },
+    {
         "code": "mr-modi",
         "autonym": "mr-modi",
         "name": "Marathi (Modi script)"
@@ -5578,6 +5623,16 @@
         "code": "nd",
         "autonym": "nd",
         "name": "North Ndebele"
+    },
+    {
+        "code": "new-deva",
+        "autonym": "new-deva",
+        "name": "Newari (Devanagari script)"
+    },
+    {
+        "code": "new-newa",
+        "autonym": "new-newa",
+        "name": "Newari (Newar script)"
     },
     {
         "code": "nic",
@@ -5705,6 +5760,31 @@
         "name": "Old Breton"
     },
     {
+        "code": "oc-auvern",
+        "autonym": "oc-auvern",
+        "name": "Auvergnat"
+    },
+    {
+        "code": "oc-gascon",
+        "autonym": "oc-gascon",
+        "name": "Gascon"
+    },
+    {
+        "code": "oc-lemosin",
+        "autonym": "oc-lemosin",
+        "name": "Limousin"
+    },
+    {
+        "code": "oc-lengadoc",
+        "autonym": "oc-lengadoc",
+        "name": "Languedocien"
+    },
+    {
+        "code": "oc-provenc",
+        "autonym": "oc-provenc",
+        "name": "Provençal"
+    },
+    {
         "code": "oco",
         "autonym": "oco",
         "name": "Old Cornish"
@@ -5758,6 +5838,11 @@
         "code": "oka",
         "autonym": "oka",
         "name": "Okanagan"
+    },
+    {
+        "code": "oki",
+        "autonym": "oki",
+        "name": "Ogiek"
     },
     {
         "code": "oma",
@@ -5818,6 +5903,11 @@
         "code": "pa-guru",
         "autonym": "pa-guru",
         "name": "Punjabi (Gurmukhi script)"
+    },
+    {
+        "code": "pa-mahj",
+        "autonym": "pa-mahj",
+        "name": "Punjabi (Mahajani script)"
     },
     {
         "code": "paa",
@@ -5988,6 +6078,11 @@
         "code": "pov",
         "autonym": "pov",
         "name": "Upper Guinea Crioulo"
+    },
+    {
+        "code": "pox",
+        "autonym": "pox",
+        "name": "Polabian"
     },
     {
         "code": "ppu",

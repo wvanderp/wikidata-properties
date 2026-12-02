@@ -4163,7 +4163,7 @@
         "apiUrl": "//ka.wikipedia.org/w/api.php",
         "languageCode": "ka",
         "group": "wiki",
-        "logo": "//ka.wikipedia.org/static/images/project-logos/kawiki-200000.png",
+        "logo": "//ka.wikipedia.org/static/images/project-logos/kawiki.png",
         "mobileUrl": "https://ka.wikipedia.org"
     },
     "kawikibooks": {
